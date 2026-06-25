@@ -62,6 +62,7 @@ Pre-configured starters connecting popular front-end frameworks to headless CMS 
 
 ### Next.js
 - [nextjs-corporate-starter](https://github.com/strapi/nextjs-corporate-starter) - Strapi + Next.js starter for corporate websites. ★1k
+- [Payload Components](https://www.payload-components.xyz/) - MIT registry and CLI for installing wired Payload CMS blocks into Payload v3 and Next.js projects.
 - [UnfoldCMS + Next.js integration guide](https://unfoldcms.com/unfoldcms-nextjs-integration) - REST API walkthrough for consuming UnfoldCMS headlessly in Next.js.
 
 ### Astro
